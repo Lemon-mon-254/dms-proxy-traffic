@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -266,7 +267,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankActionButton {
+                        DActionButton {
                             buttonSize: 28
                             iconSize: 16
                             iconName: "keyboard_arrow_up"
@@ -276,7 +277,7 @@ PluginSettings {
                             onClicked: root.moveCardUp(index)
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             buttonSize: 28
                             iconSize: 16
                             iconName: "keyboard_arrow_down"

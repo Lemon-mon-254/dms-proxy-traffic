@@ -10,7 +10,7 @@
     "component": "./ProxyTrafficWidget.qml",
     "settings": "./ProxyTrafficSettings.qml",
     "dependencies": ["nft", "sudo", "curl", "jq", "ss"],
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "permissions": [
         "settings_read",
         "settings_write",

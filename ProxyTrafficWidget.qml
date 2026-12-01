@@ -3,6 +3,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -550,7 +551,7 @@ PluginComponent {
                 Column {
                     anchors.centerIn: parent
                     spacing: 4
-                    DankIcon {
+                    DIcon {
                         name: "arrow_downward"
                         size: Theme.iconSize
                         color: Theme.primary
@@ -581,7 +582,7 @@ PluginComponent {
                 Column {
                     anchors.centerIn: parent
                     spacing: 4
-                    DankIcon {
+                    DIcon {
                         name: "arrow_upward"
                         size: Theme.iconSize
                         color: Theme.error
@@ -1109,7 +1110,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "swap_vert"
                 size: Theme.iconSize - 4
                 color: root.sampleOk ? Theme.primary : Theme.surfaceVariantText
@@ -1154,7 +1155,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "swap_vert"
                 size: Theme.iconSize - 4
                 color: root.sampleOk ? Theme.primary : Theme.surfaceVariantText
